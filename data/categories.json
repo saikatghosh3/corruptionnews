@@ -1,0 +1,268 @@
+[
+  {
+    "slug": "special-investigation",
+    "name": "বিশেষ অনুসন্ধান",
+    "description": "সাইটের সবচেয়ে গুরুত্বপূর্ণ বিভাগ — এক্সক্লুসিভ তদন্ত, গোপন নথি ও মাঠপর্যায়ের অনুসন্ধান",
+    "subcategories": [
+      {"slug": "exclusive-investigation", "name": "এক্সক্লুসিভ তদন্ত", "description": "শুধুমাত্র CorruptionNewsBD24-এ পাওয়া অনুসন্ধান"},
+      {"slug": "investigative-series", "name": "অনুসন্ধানী সিরিজ", "description": "ধারাবাহিক অনুসন্ধানী প্রতিবেদন"},
+      {"slug": "secret-documents", "name": "গোপন নথি", "description": "ফাঁস হওয়া বা গোপনীয় নথিভিত্তিক প্রতিবেদন"},
+      {"slug": "field-investigation", "name": "মাঠপর্যায়ের অনুসন্ধান", "description": "সরাসরি মাঠ থেকে সংগৃহীত তথ্য ও প্রমাণ"},
+      {"slug": "sting-proof-investigation", "name": "স্টিং/প্রমাণভিত্তিক অনুসন্ধান", "description": "ভিডিও,অডিও বা অন্যান্য প্রমাণভিত্তিক অনুসন্ধান"},
+      {"slug": "follow-up-investigation", "name": "ফলোআপ তদন্ত", "description": "আগের প্রতিবেদনের ধারাবাহিক অনুসন্ধান"},
+      {"slug": "investigation-results", "name": "অনুসন্ধানের ফলাফল", "description": "অনুসন্ধানের পরিণতি ও প্রভাব"}
+    ]
+  },
+  {
+    "slug": "government-corruption",
+    "name": "সরকারি দুর্নীতি",
+    "description": "মন্ত্রণালয়, অধিদপ্তর ও সরকারি প্রতিষ্ঠানের দুর্নীতি",
+    "subcategories": [
+      {"slug": "ministry", "name": "মন্ত্রণালয়", "description": "মন্ত্রণালয় পর্যায়ের দুর্নীতি ও অনিয়ম"},
+      {"slug": "directorates", "name": "অধিদপ্তর", "description": "অধিদপ্তর পর্যায়ের অনিয়ম ও দুর্নীতি"},
+      {"slug": "government-agencies", "name": "সরকারি সংস্থা", "description": "সরকারি সংস্থাগুলোর দুর্নীতি"},
+      {"slug": "autonomous-bodies", "name": "স্বায়ত্তশাসিত প্রতিষ্ঠান", "description": "স্বায়ত্তশাসিত প্রতিষ্ঠানের অনিয়ম"},
+      {"slug": "government-officers", "name": "সরকারি কর্মকর্তা", "description": "কর্মকর্তাদের দুর্নীতি ও অবৈধ কার্যকলাপ"},
+      {"slug": "abuse-of-power", "name": "ক্ষমতার অপব্যবহার", "description": "পদাধিকারবলে ক্ষমতার অপব্যবহার"},
+      {"slug": "bribe-commission", "name": "ঘুষ ও কমিশন", "description": "ঘুষ, কমিশন ও অবৈধ আয়"},
+      {"slug": "recruitment-promotion-trade", "name": "নিয়োগ ও পদোন্নতি বাণিজ্য", "description": "নিয়োগ ও পদোন্নতিতে অনিয়ম"},
+      {"slug": "transfer-posting-trade", "name": "বদলি ও পোস্টিং বাণিজ্য", "description": "বদলি ও পোস্টিংয়ে অনিয়ম ও ঘুষ"}
+    ]
+  },
+  {
+    "slug": "development-projects",
+    "name": "উন্নয়ন প্রকল্প ও মেগা প্রজেক্ট",
+    "description": "সরকারি উন্নয়ন প্রকল্প, মেগা প্রজেক্ট ও অবকাঠামোর দুর্নীতি",
+    "subcategories": [
+      {"slug": "lged", "name": "LGED", "description": "উপজেলা পরিকল্পনা ও উন্নয়ন কর্মসূচি"},
+      {"slug": "roads-pathways", "name": "সড়ক ও জনপথ", "description": "সড়ক, মহাসড়ক ও জনপথ নির্মাণের অনিয়ম"},
+      {"slug": "pwd", "name": "গণপূর্ত", "description": "গণপূর্ত বিভাগের প্রকল্পের দুর্নীতি"},
+      {"slug": "bridges-infrastructure", "name": "সেতু ও অবকাঠামো", "description": "সেতু, ভবন ও অবকাঠামো নির্মাণের অনিয়ম"},
+      {"slug": "railway", "name": "রেলওয়ে", "description": "রেলওয়ে প্রকল্পের দুর্নীতি"},
+      {"slug": "electricity-fuel", "name": "বিদ্যুৎ ও জ্বালানি", "description": "বিদ্যুৎ ও জ্বালানি খাতের দুর্নীতি"},
+      {"slug": "water-sanitation", "name": "পানি ও স্যানিটেশন", "description": "পানি সরবরাহ ও স্যানিটেশন প্রকল্পের অনিয়ম"},
+      {"slug": "cost-increase", "name": "প্রকল্প ব্যয় বৃদ্ধি", "description": "অনাবশ্যকভাবে প্রকল্পের ব্যয় বৃদ্ধি"},
+      {"slug": "substandard-work", "name": "নিম্নমানের কাজ", "description": "মানহীন ও নিম্নমানের নির্মাণ কাজ"},
+      {"slug": "fake-bills", "name": "ভুয়া বিল", "description": "ভুয়া বিল ও অতিরিক্ত বিল প্রদান"},
+      {"slug": "money-without-work", "name": "কাজ না করেই টাকা উত্তোলন", "description": "প্রকল্পে কাজ না করেই অর্থ উত্তোলন"}
+    ]
+  },
+  {
+    "slug": "tender-procurement",
+    "name": "টেন্ডার ও Procurement Corruption",
+    "description": "টেন্ডার প্রক্রিয়া, সিন্ডিকেট ও ক্রয়-বিক্রয়ের দুর্নীতি",
+    "subcategories": [
+      {"slug": "tender-manipulation", "name": "টেন্ডার কারসাজি", "description": "টেন্ডার প্রক্রিয়ায় জালিয়াতি ও কারসাজি"},
+      {"slug": "syndicate", "name": "সিন্ডিকেট", "description": "টেন্ডার সিন্ডিকেট ও অবৈধ চুক্তি"},
+      {"slug": "collusion", "name": "যোগসাজশ", "description": "ঠিকাদার ও কর্মকর্তাদের মধ্যে যোগসাজশ"},
+      {"slug": "excessive-pricing", "name": "অতিরিক্ত দর", "description": "বাজারমূল্যের চেয়ে অতিরিক্ত দর প্রদান"},
+      {"slug": "single-tender", "name": "একক দরপত্র", "description": "একক দরপত্র বা প্রতিযোগিতাহীন ক্রয়"},
+      {"slug": "fake-competition", "name": "ভুয়া প্রতিযোগিতা", "description": "ভুয়া প্রতিযোগিতার মাধ্যমে টেন্ডার আদায়"},
+      {"slug": "contractor-official-collusion", "name": "ঠিকাদার-সরকারি কর্মকর্তা যোগসাজশ", "description": "ঠিকাদার ও সরকারি কর্মকর্তার যোগসাজশ"},
+      {"slug": "inflated-cost", "name": "কাজের মূল্য ফুলিয়ে দেখানো", "description": "কাজের খরচ কৃত্রিমভাবে বাড়ানো"},
+      {"slug": "blacklisted-getting-work", "name": "কালো তালিকাভুক্ত প্রতিষ্ঠানের কাজ পাওয়া", "description": "নিষিদ্ধ তালিকাভুক্ত প্রতিষ্ঠানের পুনরায় কাজ পাওয়া"},
+      {"slug": "egp-irregularity", "name": "e-GP অনিয়ম", "description": "ইলেকট্রনিক সরকারি ক্রয় ব্যবস্থায় অনিয়ম"}
+    ]
+  },
+  {
+    "slug": "public-service-corruption",
+    "name": "জনসেবা দুর্নীতি",
+    "description": "যেখানে সাধারণ মানুষ সরাসরি ভুক্তভোগী — হাসপাতাল, শিক্ষা, ভূমি অফিসসহ সকল জনসেবায় দুর্নীতি",
+    "subcategories": [
+      {"slug": "hospital-healthcare", "name": "হাসপাতাল ও স্বাস্থ্যসেবা", "description": "হাসপাতাল, ঔষধ ও চিকিৎসাসেবায় অনিয়ম"},
+      {"slug": "education", "name": "শিক্ষা", "description": "শিক্ষাপ্রতিষ্ঠান ও শিক্ষাখাতের দুর্নীতি"},
+      {"slug": "land-office", "name": "ভূমি অফিস", "description": "ভূমি রেকর্ড, নামজারি ও ভূমি অফিসের অনিয়ম"},
+      {"slug": "passport-immigration", "name": "পাসপোর্ট ও ইমিগ্রেশন", "description": "পাসপোর্ট ও ইমিগ্রেশন সেবায় অনিয়ম"},
+      {"slug": "police", "name": "পুলিশ", "description": "পুলিশ বাহিনীর দুর্নীতি ও অনিয়ম"},
+      {"slug": "brta", "name": "বিআরটিএ", "description": "বাংলাদেশ রোড ট্রান্সপোর্ট অথরিটির অনিয়ম"},
+      {"slug": "city-corporation", "name": "সিটি করপোরেশন", "description": "সিটি করপোরেশন ও পৌরসেবায় দুর্নীতি"},
+      {"slug": "wasa", "name": "ওয়াসা", "description": "পানি সরবরাহ ও পয়ঃনিষ্কাশন কর্তৃপক্ষের অনিয়ম"},
+      {"slug": "electricity-gas", "name": "বিদ্যুৎ ও গ্যাস", "description": "বিদ্যুৎ ও গ্যাস সরবরাহের সেবায় অনিয়ম"},
+      {"slug": "sub-registry", "name": "সাব-রেজিস্ট্রি", "description": "সাব-রেজিস্ট্রি অফিসের অনিয়ম ও ঘুষ"},
+      {"slug": "tax-customs", "name": "কর ও কাস্টমস", "description": "কর ও কাস্টমস বিভাগের দুর্নীতি"}
+    ]
+  },
+  {
+    "slug": "power-politics-accountability",
+    "name": "ক্ষমতা, রাজনীতি ও জবাবদিহি",
+    "description": "রাজনৈতিক দুর্নীতি, ক্ষমতার অপব্যবহার ও জবাবদিহি — শক্ত সাংবাদিকতা ও আইনি যাচাই জরুরি",
+    "subcategories": [
+      {"slug": "political-corruption", "name": "রাজনৈতিক দুর্নীতি", "description": "রাজনৈতিক ব্যক্তিদের দুর্নীতি ও অনিয়ম"},
+      {"slug": "abuse-of-power", "name": "ক্ষমতার অপব্যবহার", "description": "ক্ষমতার অপব্যবহারের ঘটনা"},
+      {"slug": "election-finance", "name": "নির্বাচনী অর্থ", "description": "নির্বাচনে অর্থ ব্যবহারের অনিয়ম"},
+      {"slug": "illegal-assets", "name": "অবৈধ সম্পদ", "description": "অবৈধ সম্পদ অর্জন ও ঘোষণা"},
+      {"slug": "nepotism", "name": "স্বজনপ্রীতি", "description": "স্বজনপ্রীতি ও আপনারত্ব"},
+      {"slug": "political-influence", "name": "রাজনৈতিক প্রভাব খাটানো", "description": "রাজনৈতিক প্রভাব ব্যবহার করে সুবিধা আদায়"},
+      {"slug": "influential-person-corruption", "name": "প্রভাবশালী ব্যক্তির দুর্নীতি", "description": "প্রভাবশালী ব্যক্তিদের দুর্নীতি"},
+      {"slug": "government-asset-use", "name": "সরকারি সম্পদ ব্যবহার", "description": "সরকারি সম্পদের ব্যক্তিগত ব্যবহার"},
+      {"slug": "party-influence-syndicate", "name": "দলীয় প্রভাব ও সিন্ডিকেট", "description": "দলীয় প্রভাব ব্যবহারে সিন্ডিকেট"}
+    ]
+  },
+  {
+    "slug": "economy-bank-finance",
+    "name": "অর্থনীতি, ব্যাংক ও আর্থিক অপরাধ",
+    "description": "ব্যাংক লুট, ঋণ কেলেঙ্কারি, অর্থপাচার ও আর্থিক জালিয়াতি",
+    "subcategories": [
+      {"slug": "bank-loot", "name": "ব্যাংক লুট", "description": "ব্যাংকিং খাতে লুটপাট ও দুর্নীতি"},
+      {"slug": "loan-scandal", "name": "ঋণ কেলেঙ্কারি", "description": "ঋণ বিতরণে অনিয়ম ও কেলেঙ্কারি"},
+      {"slug": "money-laundering", "name": "অর্থপাচার", "description": "অবৈধ অর্থ স্থানান্তর ও পাচার"},
+      {"slug": "stock-market-irregularity", "name": "শেয়ারবাজার অনিয়ম", "description": "শেয়ারবাজারে অনিয়ম ও জালিয়াতি"},
+      {"slug": "fake-companies", "name": "ভুয়া কোম্পানি", "description": "ভুয়া কোম্পানি প্রতিষ্ঠা ও জালিয়াতি"},
+      {"slug": "financial-fraud", "name": "আর্থিক জালিয়াতি", "description": "বিভিন্ন ধরনের আর্থিক জালিয়াতি"},
+      {"slug": "tax-evasion", "name": "কর ফাঁকি", "description": "কর ফাঁকি ও কর চুরি"},
+      {"slug": "illegal-assets", "name": "অবৈধ সম্পদ", "description": "অবৈধ সম্পদ অর্জন"},
+      {"slug": "foreign-assets", "name": "বিদেশে সম্পদ", "description": "বিদেশে অবৈধ সম্পদ অর্জন"}
+    ]
+  },
+  {
+    "slug": "corporate-business",
+    "name": "কর্পোরেট ও ব্যবসায়িক দুর্নীতি",
+    "description": "শুধু সরকারি খাত নয় — কর্পোরেট ও ব্যবসায়িক খাতের দুর্নীতি",
+    "subcategories": [
+      {"slug": "corporate-fraud", "name": "কর্পোরেট জালিয়াতি", "description": "কর্পোরেট প্রতিষ্ঠানের জালিয়াতি"},
+      {"slug": "consumer-fraud", "name": "ভোক্তা প্রতারণা", "description": "ভোক্তাদের প্রতারণা ও ক্ষতিসাধন"},
+      {"slug": "market-syndicate", "name": "বাজার সিন্ডিকেট", "description": "বাজারে সিন্ডিকেট ও মূল্য নিয়ন্ত্রণ"},
+      {"slug": "monopoly", "name": "একচেটিয়া ব্যবসা", "description": "একচেটিয়া ব্যবসা ও প্রতিযোগিতা দমন"},
+      {"slug": "worker-exploitation", "name": "শ্রমিক শোষণ", "description": "শ্রমিকদের শোষণ ও অধিকার খর্ব"},
+      {"slug": "environmental-violation", "name": "পরিবেশ আইন লঙ্ঘন", "description": "পরিবেশ আইন লঙ্ঘন করে ব্যবসা"},
+      {"slug": "business-govt-benefit-misuse", "name": "ব্যবসা প্রতিষ্ঠানের সরকারি সুবিধার অপব্যবহার", "description": "সরকারি সুবিধা অপব্যবহার করে ব্যবসা"}
+    ]
+  },
+  {
+    "slug": "law-courts-justice",
+    "name": "আইন, আদালত ও বিচার",
+    "description": "দুর্নীতি মামলা, দুদক, হাইকোর্ট ও বিচারিক প্রক্রিয়া",
+    "subcategories": [
+      {"slug": "corruption-cases", "name": "দুর্নীতি মামলা", "description": "দুর্নীতির মামলা ও তদন্ত"},
+      {"slug": "acc", "name": "দুদক", "description": "দুর্নীতি দমন কমিশনের কার্যক্রম"},
+      {"slug": "high-court", "name": "হাইকোর্ট", "description": "হাইকোর্টের গুরুত্বপূর্ণ রায়"},
+      {"slug": "appellate-division", "name": "আপিল বিভাগ", "description": "আপিল বিভাগের রায়"},
+      {"slug": "arrest", "name": "গ্রেপ্তার", "description": "দুর্নীতির মামলায় গ্রেপ্তার"},
+      {"slug": "remand", "name": "রিমান্ড", "description": "রিমান্ড ও জিজ্ঞাসাবাদ"},
+      {"slug": "chargesheet", "name": "চার্জশিট", "description": "চার্জশিট দাখিল ও বিচারিক প্রক্রিয়া"},
+      {"slug": "verdict", "name": "রায়", "description": "আদালতের রায় ও সিদ্ধান্ত"},
+      {"slug": "sentence", "name": "সাজা", "description": "দুর্নীতিবিরোধী মামলায় সাজা"},
+      {"slug": "case-dismissal", "name": "মামলা খারিজ", "description": "মামলা খারিজ হওয়ার প্রবণতা"}
+    ]
+  },
+  {
+    "slug": "whistleblower",
+    "name": "Whistleblower / তথ্যদাতা",
+    "description": "সাইটের signature section — তথ্যদাতা-কেন্দ্রিক ব্যবস্থা, নিরাপদে তথ্য পাঠান",
+    "subcategories": [
+      {"slug": "give-info", "name": "তথ্য দিন", "description": "দুর্নীতির তথ্য জানান"},
+      {"slug": "secret-source", "name": "গোপন সূত্র", "description": "গোপন সূত্র থেকে তথ্য সংগ্রহ"},
+      {"slug": "send-documents", "name": "নথি পাঠান", "description": "গুরুত্বপূর্ণ নথি পাঠান"},
+      {"slug": "public-interest-complaint", "name": "জনস্বার্থের অভিযোগ", "description": "জনস্বার্থে অভিযোগ জানান"},
+      {"slug": "corruption-proof", "name": "দুর্নীতির প্রমাণ", "description": "দুর্নীতির প্রমাণ পাঠান"},
+      {"slug": "send-info-safely", "name": "নিরাপদে তথ্য পাঠান", "description": "নিরাপদে তথ্য পাঠানোর ব্যবস্থা"},
+      {"slug": "citizen-reporter", "name": "Citizen Reporter", "description": "নাগরিক সাংবাদিক হিসেবে তথ্য দিন"}
+    ]
+  },
+  {
+    "slug": "document-leak",
+    "name": "ফাঁস হওয়া নথি / Document Leak",
+    "description": "খুব গুরুত্বপূর্ণ বিভাগ — সরকারি ও বেসরকারি নথি ফাঁসের প্রতিবেদন",
+    "subcategories": [
+      {"slug": "government-documents", "name": "সরকারি নথি", "description": "সরকারি নথি ও ফাইল ফাঁস"},
+      {"slug": "tender-documents", "name": "টেন্ডার ডকুমেন্ট", "description": "টেন্ডার সংক্রান্ত নথি ফাঁস"},
+      {"slug": "office-orders", "name": "অফিস আদেশ", "description": "অফিস আদেশ ও নির্দেশনা ফাঁস"},
+      {"slug": "contracts", "name": "চুক্তিপত্র", "description": "চুক্তিপত্র ও চুক্তি ফাঁস"},
+      {"slug": "audit-reports", "name": "অডিট রিপোর্ট", "description": "অডিট রিপোর্ট ফাঁস"},
+      {"slug": "investigation-reports", "name": "তদন্ত রিপোর্ট", "description": "তদন্ত রিপোর্ট ফাঁস"},
+      {"slug": "court-documents", "name": "আদালতের নথি", "description": "আদালতের নথি ও রায় ফাঁস"},
+      {"slug": "leaked-correspondence", "name": "ফাঁস হওয়া চিঠিপত্র", "description": "চিঠিপত্র ও সঞ্চার ফাঁস"}
+    ]
+  },
+  {
+    "slug": "fact-check",
+    "name": "Fact Check",
+    "description": "ভুয়া বা বিভ্রান্তিকর তথ্য যাচাইয়ের বিভাগ",
+    "subcategories": [
+      {"slug": "political-claim-verification", "name": "রাজনৈতিক দাবি যাচাই", "description": "রাজনীতিবিদদের দাবি যাচাই"},
+      {"slug": "govt-claim-verification", "name": "সরকারি দাবি যাচাই", "description": "সরকারের দাবি যাচাই"},
+      {"slug": "viral-info-verification", "name": "ভাইরাল তথ্য যাচাই", "description": "ভাইরাল তথ্য ও দাবি যাচাই"},
+      {"slug": "fake-documents", "name": "ভুয়া নথি", "description": "ভুয়া নথি ও ছবি শনাক্তকরণ"},
+      {"slug": "false-information", "name": "ভুল তথ্য", "description": "ভুল বা বিভ্রান্তিকর তথ্য শনাক্তকরণ"},
+      {"slug": "true-or-false", "name": "সত্য না মিথ্যা?", "description": "তথ্যের সত্যতা যাচাই"}
+    ]
+  },
+  {
+    "slug": "accountability-profile",
+    "name": "কে এই ব্যক্তি?",
+    "description": "Accountability Profile — গুরুত্বপূর্ণ ব্যক্তিদের পরিচিতি, সম্পদ, অভিযোগ ও তদন্তের ডাটাবেস",
+    "subcategories": []
+  },
+  {
+    "slug": "corruption-data",
+    "name": "দুর্নীতির ডাটা",
+    "description": "Data Journalism — তথ্য-উপাত্তের গভীরে গিয়ে দুর্নীতির বাস্তবতা",
+    "subcategories": [
+      {"slug": "district-corruption", "name": "জেলা ভিত্তিক দুর্নীতি", "description": "জেলা ভিত্তিক দুর্নীতির তথ্য"},
+      {"slug": "institution-complaint", "name": "প্রতিষ্ঠানভিত্তিক অভিযোগ", "description": "প্রতিষ্ঠান ভিত্তিক অভিযোগের ডাটা"},
+      {"slug": "project-expenditure", "name": "প্রকল্পভিত্তিক ব্যয়", "description": "প্রকল্পের ব্যয় বিশ্লেষণ"},
+      {"slug": "tender-analysis", "name": "টেন্ডার বিশ্লেষণ", "description": "টেন্ডার প্রক্রিয়ার ডাটা বিশ্লেষণ"},
+      {"slug": "corruption-map", "name": "দুর্নীতির মানচিত্র", "description": "দুর্নীতির মানচিত্রভিত্তিক ডাটা"},
+      {"slug": "case-verdict-database", "name": "মামলা ও রায়ের ডাটাবেস", "description": "মামলা ও রায়ের ডাটাবেস"},
+      {"slug": "infographics", "name": "ইনফোগ্রাফিক", "description": "ইনফোগ্রাফিক ও ভিজ্যুয়াল ডাটা"}
+    ]
+  },
+  {
+    "slug": "district-local-corruption",
+    "name": "জেলা ও স্থানীয় দুর্নীতি",
+    "description": "বিভাগ ও জেলা পর্যায়ের স্থানীয় প্রশাসন, পৌরসভা ও ইউনিয়ন পরিষদের দুর্নীতি",
+    "subcategories": [
+      {"slug": "dhaka", "name": "ঢাকা", "description": "ঢাকা বিভাগের দুর্নীতি"},
+      {"slug": "chattogram", "name": "চট্টগ্রাম", "description": "চট্টগ্রাম বিভাগের দুর্নীতি"},
+      {"slug": "rajshahi", "name": "রাজশাহী", "description": "রাজশাহী বিভাগের দুর্নীতি"},
+      {"slug": "khulna", "name": "খুলনা", "description": "খুলনা বিভাগের দুর্নীতি"},
+      {"slug": "barishal", "name": "বরিশাল", "description": "বরিশাল বিভাগের দুর্নীতি"},
+      {"slug": "sylhet", "name": "সিলেট", "description": "সিলেট বিভাগের দুর্নীতি"},
+      {"slug": "rangpur", "name": "রংপুর", "description": "রংপুর বিভাগের দুর্নীতি"},
+      {"slug": "mymensingh", "name": "ময়মনসিংহ", "description": "ময়মনসিংহ বিভাগের দুর্নীতি"}
+    ]
+  },
+  {
+    "slug": "international-corruption",
+    "name": "আন্তর্জাতিক দুর্নীতি",
+    "description": "বিদেশে অর্থপাচার, Offshore Company ও আন্তর্জাতিক তদন্ত",
+    "subcategories": [
+      {"slug": "foreign-money-laundering", "name": "বিদেশে অর্থপাচার", "description": "বিদেশে অর্থ পাচারের পথ ও তদন্ত"},
+      {"slug": "offshore-companies", "name": "Offshore Company", "description": "অফশোর কোম্পানি ও গোপন সম্পদ"},
+      {"slug": "international-sanctions", "name": "আন্তর্জাতিক নিষেধাজ্ঞা", "description": "আন্তর্জাতিক নিষেধাজ্ঞা ও প্রতিবন্ধন"},
+      {"slug": "bangladeshi-assets-abroad", "name": "বিদেশে বাংলাদেশিদের সম্পদ", "description": "বিদেশে বাংলাদেশিদের অবৈধ সম্পদ"},
+      {"slug": "global-corruption", "name": "বৈশ্বিক দুর্নীতি", "description": "বৈশ্বিক পর্যায়ের দুর্নীতি"},
+      {"slug": "cross-border-investigation", "name": "Cross-border investigation", "description": "আন্তর্জাতিক সীমাপার তদন্ত"}
+    ]
+  },
+  {
+    "slug": "public-complaints",
+    "name": "জনঅভিযোগ",
+    "description": "Whistleblower থেকে আলাদা — নাগরিকরা সরাসরি জানাতে পারবে কোথায় দুর্নীতি হচ্ছে",
+    "subcategories": []
+  },
+  {
+    "slug": "follow-up",
+    "name": "Follow-Up / এরপর কী হলো?",
+    "description": "প্রতিটি অনুসন্ধানের পর — তদন্ত হয়েছে কি? কর্মকর্তা বদলি হয়েছে কি? মামলা হয়েছে কি?",
+    "subcategories": []
+  },
+  {
+    "slug": "right-to-reply",
+    "name": "Right to Reply",
+    "description": "অভিযুক্ত ব্যক্তি বা প্রতিষ্ঠানকে বক্তব্য, প্রতিবাদ, ব্যাখ্যা ও সংশোধনের সুযোগ",
+    "subcategories": []
+  },
+  {
+    "slug": "opinion-analysis",
+    "name": "মতামত ও বিশ্লেষণ",
+    "description": "সম্পাদকীয়, বিশেষ কলাম, দুর্নীতি ও নীতি বিশ্লেষণ",
+    "subcategories": [
+      {"slug": "editorial", "name": "সম্পাদকীয়", "description": "সম্পাদকীয় মতামত"},
+      {"slug": "special-column", "name": "বিশেষ কলাম", "description": "বিশেষ কলাম ও প্রতিবেদন"},
+      {"slug": "corruption-analysis", "name": "দুর্নীতি বিশ্লেষণ", "description": "দুর্নীতির গভীর বিশ্লেষণ"},
+      {"slug": "policy-analysis", "name": "নীতি বিশ্লেষণ", "description": "নীতিগত বিশ্লেষণ ও মূল্যায়ন"},
+      {"slug": "expert-opinion", "name": "বিশেষজ্ঞ মতামত", "description": "বিশেষজ্ঞদের মতামত ও বিশ্লেষণ"}
+    ]
+  }
+]
