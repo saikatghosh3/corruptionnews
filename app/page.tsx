@@ -5,6 +5,7 @@ import { NewsTicker } from '@/components/site/news-ticker'
 import { TypingHeading } from '@/components/site/typing-heading'
 import { NewsCard } from '@/components/news/news-card'
 import { DistrictSidebar, DistrictMobileChips } from '@/components/site/district-sidebar'
+import { VideoNewsSection } from '@/components/site/video-news'
 import { getFeaturedNews, getNewsByCategory } from '@/lib/news'
 
 const HOME_CATEGORIES = [
@@ -74,6 +75,9 @@ export default function Home() {
             <NewsCard article={featured} featured/>
           </section>
         )}
+
+        {/* ── Video news ── */}
+        <VideoNewsSection/>
 
         {/* ── Category sections with sidebar ── */}
         <div className="mx-auto w-full max-w-[1160px] px-5">

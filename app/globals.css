@@ -23,4 +23,15 @@
 html { scroll-behavior: smooth; overflow-x: clip; }
 body { background: var(--color-paper); color: var(--color-ink); line-height: 1.65; -webkit-font-smoothing: antialiased; }
 
+@layer components {
+  .legal-body { @apply space-y-3 text-[14.5px] leading-relaxed text-ink/80; }
+  .legal-body p { @apply text-[14.5px] leading-relaxed; }
+  .legal-body ul { @apply my-1 space-y-2 pl-1; }
+  .legal-body li { @apply flex items-start gap-3 text-[13.5px] leading-relaxed text-subtle; }
+  .legal-body li::before { content: ''; @apply mt-[8px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent; }
+  .legal-body strong { @apply font-bold text-ink; }
+  .legal-body .legal-tag { @apply inline-block rounded-md px-1.5 py-0.5 font-semibold text-primary; }
+  .legal-body a { @apply font-bold text-primary underline decoration-primary/30 underline-offset-2 transition-colors hover:text-deep hover:decoration-deep; }
+}
+
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }

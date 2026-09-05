@@ -103,12 +103,12 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40">
       {/* ── Upper strip: white bg, black text, logo + action buttons ── */}
-      <div className="hidden border-b border-gray-200 bg-white lg:block">
-        <div className="mx-auto flex w-full max-w-[1160px] items-center justify-between px-5 py-3">
-          <Link href="/" className="flex items-center">
-            <img src="/logo/logosvg.png" alt="CorruptionNewsBD24" className="h-[clamp(80px,10vw,120px)] w-auto"/>
+      <div className="border-b border-gray-200 bg-white">
+        <div className="mx-auto flex w-full max-w-[1160px] items-center justify-between gap-4 px-4 py-3 sm:px-5">
+          <Link href="/" className="flex min-w-0 items-center justify-center lg:justify-start" aria-label="CorruptionNewsBD24 - প্রচ্ছদ">
+            <img src="/logo/upperlogo2.jpeg" alt="CorruptionNewsBD24" className="h-[clamp(44px,8.5vw,120px)] w-auto max-w-full object-contain"/>
           </Link>
-          <div className="flex items-center gap-2.5">
+          <div className="hidden items-center gap-2.5 sm:flex">
             {specialActions.map(a => (
               <Link key={a.label} href={a.href} className={`group/btn inline-flex items-center gap-2 rounded-lg bg-gradient-to-r ${a.color} ${a.hoverBg} ${a.shadow} px-4 py-2.5 text-[12px] font-bold text-white shadow-md transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0`}>
                 <span className="grid h-6 w-6 place-items-center rounded-md bg-white/20 transition-colors group-hover/btn:bg-white/30">
@@ -257,6 +257,14 @@ export function Footer() {
           <Link href="/about" className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-bold text-accent transition-colors hover:text-white">
             বিস্তারিত পড়ুন <ArrowUpRight size={13}/>
           </Link>
+          <div className="mt-5 border-t border-white/10 pt-4">
+            <h4 className="mb-2.5 text-[11px] font-bold uppercase tracking-wider text-white/40">নীতিমালা</h4>
+            <div className="flex flex-wrap gap-x-5 gap-y-2">
+              <Link href="/privacy-policy" className="text-[13px] font-medium text-white/70 transition-colors hover:text-accent">গোপনীয়তা নীতি</Link>
+              <Link href="/terms" className="text-[13px] font-medium text-white/70 transition-colors hover:text-accent">শর্তাবলী</Link>
+              <Link href="/videos" className="text-[13px] font-medium text-white/70 transition-colors hover:text-accent">ভিডিও আর্কাইভ</Link>
+            </div>
+          </div>
         </div>
 
         {/* Right — 3 buttons */}
@@ -277,9 +285,16 @@ export function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-white/15">
-        <div className="mx-auto flex w-full max-w-[1160px] items-center justify-between px-5 py-3 text-xs text-white/40">
-          <span>© ২০২৬ CorruptionNewsBD24 — সর্বস্বত্ব সংরক্ষিত</span>
-          <Link href="/send-tip" className="font-bold text-accent transition-colors hover:text-white">গোপন তথ্য পাঠান</Link>
+        <div className="mx-auto flex w-full max-w-[1160px] flex-col items-center justify-between gap-2.5 px-5 py-4 text-xs text-white/40 sm:flex-row sm:gap-4">
+          <span className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center sm:justify-start sm:text-left">
+            <span>© ২০২৬ CorruptionNewsBD24 — সর্বস্বত্ব সংরক্ষিত।</span>
+            <a href="mailto:legal@corruptionnewsbd24.com" className="transition-colors hover:text-accent">legal@corruptionnewsbd24.com</a>
+          </span>
+          <nav className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 sm:justify-end">
+            <Link href="/privacy-policy" className="font-bold text-white/70 transition-colors hover:text-accent">গোপনীয়তা নীতি</Link>
+            <Link href="/terms" className="font-bold text-white/70 transition-colors hover:text-accent">শর্তাবলী</Link>
+            <Link href="/about" className="text-white/50 transition-colors hover:text-accent">আমাদের সম্পর্কে</Link>
+          </nav>
         </div>
       </div>
     </footer>
