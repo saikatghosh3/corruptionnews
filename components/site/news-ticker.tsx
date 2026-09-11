@@ -35,9 +35,9 @@ export function NewsTicker() {
               <div key={`${a.slug}-${i}`} className="flex shrink-0 items-center">
                 <Link
                   href={`/news/${a.slug}`}
-                  className="inline-flex items-baseline gap-2.5 py-2.5 text-[13.5px] leading-snug text-white/85 transition-colors hover:text-accent max-sm:text-[12.5px]"
+                  className="inline-flex items-baseline gap-2.5 py-2.5 text-[13.5px] leading-snug text-white/85 transition-colors hover:text-white max-sm:text-[12.5px]"
                 >
-                  <span className="text-[10.5px] font-bold uppercase tracking-wider text-accent/90">
+                  <span className="text-[10.5px] font-bold uppercase tracking-wider text-white/60">
                     {a.category}
                   </span>
 
