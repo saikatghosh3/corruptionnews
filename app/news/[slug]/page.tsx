@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { ArrowLeft, ChevronRight, Clock3, Send, Quote, User } from 'lucide-react'
 import { Header, Footer } from '@/components/site/site-shell'
 import { ShareButton } from '@/components/site/share-button'
+import { PrintButton } from '@/components/site/print-button'
 import { NewsGrid } from '@/components/news/news-card'
 import { getAllNews, getNewsBySlug, getRelatedNews } from '@/lib/news'
 
@@ -26,7 +27,7 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
       <Header/>
       <main>
         {/* ── Hero header ─────────────────────────── */}
-        <section className="border-b border-line bg-white">
+        <section className="border-b border-line bg-white print:hidden">
           <div className="mx-auto w-full max-w-[1160px] px-5 pb-12 pt-7">
             <nav aria-label="ব্রেডক্রাম্ব" className="flex flex-wrap items-center gap-1.5 text-xs text-subtle">
               <Link href="/" className="transition-colors hover:text-primary">প্রচ্ছদ</Link>
@@ -66,6 +67,11 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
           </div>
         </section>
 
+        {/* ── Print-only title ─────────────────────── */}
+        <div className="hidden print:block px-5 pt-6 pb-4">
+          <h1 className="font-serif text-2xl font-bold leading-snug">{a.title}</h1>
+        </div>
+
         {/* ── Cover image ─────────────────────────── */}
         <figure className="mx-auto w-full max-w-[840px] px-5 pt-9">
           <div className="overflow-hidden rounded-sm border border-line bg-chip shadow-[0_10px_28px_rgba(23,32,29,.08)]">
@@ -86,20 +92,23 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
               ))}
             </div>
 
-            <div className="mt-10 flex flex-wrap gap-2">
+            <div className="mt-10 flex flex-wrap gap-2 print:hidden">
               {[...new Set(a.tags)].map((t, i) => (
                 <Link key={`${t}-${i}`} href={`/search?query=${encodeURIComponent(t)}`} className="rounded-full border border-line bg-white px-4 py-1.5 text-xs font-medium text-subtle transition-all hover:border-primary hover:bg-chip hover:text-primary">#{t}</Link>
               ))}
             </div>
 
-            <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-7">
-              <ShareButton title={a.title}/>
+            <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-7 print:hidden">
+              <div className="flex flex-wrap items-center gap-3">
+                <ShareButton title={a.title}/>
+                <PrintButton title={a.title}/>
+              </div>
               <Link href="/send-tip" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-deep">দুর্নীতির তথ্য আছে? জানান <Send size={14}/></Link>
             </div>
           </article>
 
           {/* ── Sidebar ─────────────────────────────── */}
-          <aside className="lg:pt-2">
+          <aside className="lg:pt-2 print:hidden">
             <div className="sticky top-28 space-y-6">
               <div className="border border-line bg-white p-6 shadow-[0_10px_30px_rgba(23,32,29,.06)]">
                 <h3 className="text-[11px] font-bold uppercase tracking-[1.6px] text-primary">সম্পাদকের নোট</h3>
@@ -117,7 +126,7 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
 
         {/* ── Related ─────────────────────────────── */}
         {related.length > 0 && (
-          <section className="mx-auto w-full max-w-[1160px] px-5 pb-24">
+          <section className="mx-auto w-full max-w-[1160px] px-5 pb-24 print:hidden">
             <div className="mb-8 flex items-end gap-5">
               <div><span className="block text-xs font-bold uppercase tracking-[1.4px] text-primary">পরবর্তী পড়ুন</span><h2 className="mt-1.5 text-[30px] font-bold tracking-tight">সম্পর্কিত অনুসন্ধান</h2></div>
               <span className="mb-2 h-px flex-1 bg-line"/>

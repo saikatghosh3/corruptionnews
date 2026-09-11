@@ -35,3 +35,11 @@ body { background: var(--color-paper); color: var(--color-ink); line-height: 1.6
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+
+@media print {
+  header, footer, nav { display: none !important; }
+  body { background: #fff !important; color: #000 !important; }
+  main { padding: 0 !important; }
+  article p { color: #000 !important; }
+  figure img { max-height: 300px !important; }
+}
